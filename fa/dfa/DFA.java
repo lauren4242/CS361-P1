@@ -7,6 +7,8 @@ import java.util.*;
  * Implementation of a Deterministic Finite Automaton (DFA). A DFA consists of
  * states, transitions between states on input symbols, a start state, and a set
  * of final (accepting) states.
+ * 
+ * @author Quinton Duce
  */
 public class DFA implements DFAInterface {
 
