@@ -8,7 +8,7 @@ import java.util.Map;
  * Represents a state in a Deterministic Finite Automaton (DFA). Each state can
  * have transitions to other states based on input symbols.
  * 
- * @author Quinton Duce
+ * @author Quinton Duce, Lauren Nutting
  */
 public class DFAState extends State {
 

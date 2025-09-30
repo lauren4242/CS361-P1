@@ -1,8 +1,10 @@
 # Project 1 (DFA)
+    @author Quinton Duce, Lauren Nutting
 This program models the function of a deterministic finite automaton.
 
 ## Description
-This project demonstrates a Deterministic Finite Automata (DFA) that  
+This project demonstrates a Deterministic Finite Automata (DFA) in that it creates the elements, logic, and functionality necessary to
+generate a DFA.
 
 # Getting Started
 ## Files

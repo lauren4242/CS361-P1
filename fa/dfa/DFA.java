@@ -8,7 +8,7 @@ import java.util.*;
  * states, transitions between states on input symbols, a start state, and a set
  * of final (accepting) states.
  * 
- * @author Quinton Duce
+ * @author Quinton Duce, Lauren Nutting
  */
 public class DFA implements DFAInterface {
 
